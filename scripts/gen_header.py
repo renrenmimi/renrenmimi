@@ -28,9 +28,10 @@ USER = os.environ.get("GITHUB_USER", "renrenmimi")
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 
-# Counted by hand, so they need a nudge when the picture changes:
-# 4 shipped web apps (incl. kovaflooring.com) + 8 course sites + 18 toys + this portfolio.
-LIVE_SITES = 31
+# Counted by hand, so they need a nudge when the picture changes. Recounted on
+# 2026-12-15: the 36 public repositories whose homepage answers 200 (this portfolio
+# included), plus boxarrow.vercel.app, taxlot.vercel.app and kovaflooring.com.
+LIVE_SITES = 39
 
 # The next project is about to land, so the headline count runs one ahead of what
 # GitHub shows today. It is a floor and not an override: once the real number
