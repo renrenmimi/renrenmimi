@@ -52,8 +52,9 @@ loudness, so it still works with the network off.
 **[GreenLane](https://greenlane-beryl.vercel.app)** · immigration timeline tracker
 
 Ten years of visa bulletin history, wait-time estimates, and official regulatory news.
-The data comes from every US visa bulletin since October 2015 and every Canadian Express Entry
-draw since 2015, refreshed by a scheduled job every six hours.
+The data covers US visa bulletins back to October 2015 and every Canadian Express Entry draw
+since 2015. A scheduled job checks for new draws and rules; the State Department now blocks
+scripted requests, so each new bulletin is imported by hand.
 
 <sub>`Next.js 16` `Static generation` `Python` `GitHub Actions`</sub> · [live](https://greenlane-beryl.vercel.app) · [repo](https://github.com/renrenmimi/greenlane)
 
